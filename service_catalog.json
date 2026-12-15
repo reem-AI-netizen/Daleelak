@@ -1,0 +1,199 @@
+[
+  {
+    "ref": "OFF.1",
+    "intent": "report",
+    "heading": "بلاغ عن حفرة أو إنارة متعطلة أو تراكم نفايات",
+    "text": "تتيح خدمة صور وأرسل في تطبيق مدينتي الإبلاغ عن الحفر والإنارة المتعطلة والنفايات. يحدد المستفيد موقع الملاحظة ويرفق صورة ثم يرسل البلاغ من التطبيق.",
+    "guidance": "تقدر ترفع البلاغ عبر تطبيق «مدينتي» من خدمة «صور وأرسل». حدد موقع المشكلة وأرفق صورة ثم أرسل البلاغ من التطبيق.",
+    "source_title": "صور وأرسل — أمانة منطقة الرياض",
+    "source_url": "https://alriyadh.gov.sa/ar/content/snap-send",
+    "links": [
+      {
+        "label": "شرح خدمة صور وأرسل",
+        "url": "https://alriyadh.gov.sa/ar/content/snap-send"
+      },
+      {
+        "label": "تطبيق مدينتي",
+        "url": "https://alriyadh.gov.sa/ar/content/mobile-applications/madinati"
+      }
+    ],
+    "keywords": [
+      "حفرة",
+      "حفره",
+      "حفر",
+      "نفايات",
+      "زبالة",
+      "زباله",
+      "إنارة",
+      "انارة",
+      "اناره",
+      "نظافة",
+      "نظافه",
+      "ارفع بلاغ",
+      "أرفع بلاغ",
+      "أبلغ",
+      "ابلغ"
+    ],
+    "checked_on": "2026-12-15",
+    "status": "in force",
+    "code_note": "OFF references are local identifiers, not official service codes."
+  },
+  {
+    "ref": "OFF.2",
+    "intent": "follow_report",
+    "heading": "متابعة بلاغ من تطبيق مدينتي",
+    "text": "يمكن متابعة البلاغ عبر تطبيق مدينتي بعد إرساله. هذه الإرشادات لا تعرض الحالة الفعلية لرقم بلاغ محدد.",
+    "guidance": "تقدر تتابع بلاغك عبر تطبيق «مدينتي». افتح التطبيق لمراجعة البلاغ؛ ما عندي اتصال بالنظام لعرض حالة بلاغك الفعلية هنا.",
+    "source_title": "صور وأرسل — أمانة منطقة الرياض",
+    "source_url": "https://alriyadh.gov.sa/ar/content/snap-send",
+    "links": [
+      {
+        "label": "تطبيق مدينتي",
+        "url": "https://alriyadh.gov.sa/ar/content/mobile-applications/madinati"
+      },
+      {
+        "label": "إرشادات متابعة البلاغ",
+        "url": "https://alriyadh.gov.sa/ar/content/snap-send"
+      }
+    ],
+    "keywords": [
+      "أتابع",
+      "اتابع",
+      "متابعة",
+      "حالة بلاغ",
+      "حاله بلاغ",
+      "نتيجة بلاغ"
+    ],
+    "checked_on": "2026-12-15",
+    "status": "in force",
+    "code_note": "OFF references are local identifiers, not official service codes."
+  },
+  {
+    "ref": "OFF.3",
+    "intent": "appointment",
+    "heading": "حجز موعد مع مسؤول في الأمانة",
+    "text": "تتيح أمانة منطقة الرياض خدمة حجز موعد مع مسؤول. تعرض صفحة الخدمة الرسمية التفاصيل وخيار بدء الخدمة.",
+    "guidance": "لحجز موعد مع مسؤول في أمانة منطقة الرياض، افتح صفحة «حجز موعد مع مسؤول»، وراجع التفاصيل ثم استخدم خيار «بدء الخدمة».",
+    "source_title": "حجز موعد مع مسؤول — أمانة منطقة الرياض",
+    "source_url": "https://alriyadh.gov.sa/ar/services/details?main=200&sub=200",
+    "links": [
+      {
+        "label": "حجز موعد مع مسؤول",
+        "url": "https://alriyadh.gov.sa/ar/services/details?main=200&sub=200"
+      }
+    ],
+    "keywords": [
+      "احجز موعد",
+      "أحجز موعد",
+      "حجز موعد",
+      "ابي موعد",
+      "أبي موعد",
+      "موعد مع مسؤول",
+      "موعد مع مسئول"
+    ],
+    "checked_on": "2026-12-15",
+    "status": "in force",
+    "code_note": "OFF references are local identifiers, not official service codes."
+  },
+  {
+    "ref": "OFF.4",
+    "intent": "commercial_license",
+    "heading": "إصدار رخصة تجارية لفتح محل أو مقهى أو مطعم",
+    "text": "توفر منصة بلدي خدمة إصدار رخصة تجارية. يحدد المستفيد النشاط والمساحة وموقع المنشأة. تختلف الاشتراطات بحسب النشاط، وتوجد في الصفحة الرسمية تفاصيل الخدمة وحاسبة الرسوم.",
+    "guidance": "لفتح محل أو مقهى أو مطعم، ابدأ بصفحة «إصدار رخصة تجارية» في منصة بلدي. حدد نشاطك وراجع اشتراطاته ثم ابدأ التقديم. تفاصيل الرسوم والمتطلبات تجدها في الصفحة الرسمية؛ ما أحدد لك مبلغًا ثابتًا.",
+    "source_title": "إصدار رخصة تجارية — منصة بلدي",
+    "source_url": "https://balady.gov.sa/ar/services/11010",
+    "links": [
+      {
+        "label": "إصدار رخصة تجارية — بلدي",
+        "url": "https://balady.gov.sa/ar/services/11010"
+      }
+    ],
+    "keywords": [
+      "افتح محل",
+      "أفتح محل",
+      "فتح محل",
+      "افتح مقهى",
+      "أفتح مقهى",
+      "فتح مقهى",
+      "محل قهوة",
+      "محل قهوه",
+      "مقهى",
+      "مطعم",
+      "رخصة محل",
+      "رخصه محل",
+      "رخصة تجارية",
+      "رخصه تجاريه",
+      "رخصة نشاط تجاري",
+      "نشاط تجاري"
+    ],
+    "checked_on": "2026-12-15",
+    "status": "in force",
+    "code_note": "OFF references are local identifiers, not official service codes."
+  },
+  {
+    "ref": "OFF.5",
+    "intent": "madinati_app",
+    "heading": "تحميل تطبيق مدينتي لأمانة منطقة الرياض",
+    "text": "تطبيق مدينتي تابع لأمانة منطقة الرياض ويوفر خدمات منها البلاغات والمواعيد والاستعلامات. توجد صفحة تعريفية في موقع الأمانة، وروابط التطبيق في صفحة بلاغ 940 الرسمية.",
+    "guidance": "تطبيق «مدينتي» من أمانة منطقة الرياض يتيح خدمات منها البلاغات والمواعيد والاستعلامات. تقدر تتعرف عليه من صفحة الأمانة، أو تفتح رابط المتجر المناسب لجهازك.",
+    "source_title": "مدينتي وبلاغ 940 — أمانة منطقة الرياض",
+    "source_url": "https://alriyadh.gov.sa/ar/content/mobile-applications/madinati",
+    "additional_source_urls": [
+      "https://alriyadh.gov.sa/ar/new/content/Report940"
+    ],
+    "links": [
+      {
+        "label": "صفحة تطبيق مدينتي في الأمانة",
+        "url": "https://alriyadh.gov.sa/ar/content/mobile-applications/madinati"
+      },
+      {
+        "label": "مدينتي على App Store",
+        "url": "https://apps.apple.com/us/app/mycity-%D9%85%D8%AF%D9%8A%D9%86%D8%AA%D9%8A/id1661116381"
+      },
+      {
+        "label": "مدينتي على Google Play",
+        "url": "https://play.google.com/store/apps/details?id=com.alriyadh.mycity"
+      }
+    ],
+    "keywords": [
+      "مدينتي",
+      "تحميل مدينتي",
+      "تطبيق الامانة",
+      "تطبيق الأمانة",
+      "احمل التطبيق",
+      "أحمل التطبيق",
+      "تحميل التطبيق"
+    ],
+    "checked_on": "2026-12-15",
+    "status": "in force",
+    "code_note": "OFF references are local identifiers, not official service codes."
+  },
+  {
+    "ref": "OFF.6",
+    "intent": "contact_940",
+    "heading": "التواصل مع مركز 940 بأمانة منطقة الرياض",
+    "text": "يستقبل مركز 940 بلاغات وشكاوى واستفسارات خدمات أمانة منطقة الرياض على مدار الساعة. يوضح الموقع الرسمي طرق التواصل ومنها مدينتي والاتصال على 940.",
+    "guidance": "تقدر تتواصل مع مركز أمانة منطقة الرياض على الرقم 940 للبلاغات والشكاوى والاستفسارات المتعلقة بخدمات الأمانة، أو تطلع على قنوات التواصل في الصفحة الرسمية.",
+    "source_title": "بلاغ 940 — أمانة منطقة الرياض",
+    "source_url": "https://alriyadh.gov.sa/ar/new/content/Report940",
+    "links": [
+      {
+        "label": "قنوات التواصل مع 940",
+        "url": "https://alriyadh.gov.sa/ar/new/content/Report940"
+      }
+    ],
+    "keywords": [
+      "940",
+      "رقم الامانة",
+      "رقم الأمانة",
+      "اتواصل مع الامانة",
+      "أتواصل مع الأمانة",
+      "رقم البلاغات",
+      "التواصل مع الامانة"
+    ],
+    "checked_on": "2026-12-15",
+    "status": "in force",
+    "code_note": "OFF references are local identifiers, not official service codes."
+  }
+]
